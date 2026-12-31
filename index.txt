@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bebell Digital Solutions — Desarrolla tu negocio en línea</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#DF1783',
+              pinkDark: '#b8106b',
+              pinkLight: '#fce7f3',
+              yellow: '#FACC15',
+              dark: '#111827',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased overflow-x-hidden selection:bg-brand-pink selection:text-white">
+
+  <!-- =========================================================
+       TOP ANNOUNCEMENT BAR
+  ========================================================== -->
+  <div class="hero-load bg-brand-pink text-white text-xs py-2 px-4 text-center font-medium">
+    <span>Lleva tu negocio al siguiente nivel — Contáctanos hoy y lanza tu tienda online.</span>
+  </div>
+
+  <!-- =========================================================
+       HEADER / NAVBAR
+  ========================================================== -->
+  <header class="hero-load sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2 shrink-0">
+        <!-- REPLACE: Navbar Brand Logo -->
+        <img
+          src="https://ik.imagekit.io/bebellagency/bebell-digital-solutions/website/branding/imgi_57_Logo_Bebell-03_2048x.webp?updatedAt=1798676690963"
+          alt="Bebell Digital Solutions"
+          class="h-12 w-auto object-contain"
+        />
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-gray-700 uppercase tracking-wide">
+        <a href="#inicio" class="hover:text-brand-pink transition">Inicio</a>
+        <a href="#demos" class="hover:text-brand-pink transition">Demos</a>
+        <a href="#soluciones" class="hover:text-brand-pink transition">Soluciones</a>
+        <a href="#para-quien" class="hover:text-brand-pink transition">Sectores</a>
+        <a href="#testimonios" class="hover:text-brand-pink transition">Testimonios</a>
+        <a href="#blog" class="hover:text-brand-pink transition">Blog</a>
+        <a href="#contacto" class="hover:text-brand-pink transition">Contacto</a>
+      </nav>
+
+      <!-- Right Icons & Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <button aria-label="Buscar" class="p-2 text-gray-600 hover:text-brand-pink transition">
+          <i data-lucide="search" class="w-4 h-4"></i>
+        </button>
+        
+        <a
+          href="#contacto"
+          class="hidden sm:inline-flex items-center bg-brand-pink hover:bg-brand-pinkDark text-white text-sm font-bold px-5 py-3 rounded-md transition"
+        >
+          Empezar
+        </a>
+        
+        
+        <button
+          id="mobileMenuBtn"
+          aria-label="Abrir menú"
+          class="md:hidden p-2 text-gray-700 hover:text-brand-pink transition"
+        >
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-4 space-y-3 text-sm font-medium">
+      <a href="#inicio" class="block hover:text-brand-pink">Inicio</a>
+      <a href="#demos" class="block hover:text-brand-pink">Demos</a>
+      <a href="#soluciones" class="block hover:text-brand-pink">Soluciones</a>
+      <a href="#para-quien" class="block hover:text-brand-pink">Sectores</a>
+      <a href="#testimonios" class="block hover:text-brand-pink">Testimonios</a>
+      <a href="#blog" class="block hover:text-brand-pink">Blog</a>
+      <a href="#contacto" class="block text-brand-pink font-bold">Contacto</a>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       HERO BANNER (FULL-WIDTH VIDEO)
+  ========================================================== -->
+  <section id="inicio" class="hero-video-wrap bg-brand-pink relative w-full overflow-hidden">
+    <video
+      class="w-[1200px] h-auto block object-cover p-6 lg:p-12 sm:p-2 m-auto"
+      autoplay
+      loop
+      muted
+      playsinline
+      preload="auto"
+    >
+      <source
+        src="https://ik.imagekit.io/bebellagency/bebell-digital-solutions/website/banners/hero-banner.mp4"
+        type="video/mp4"
+      />
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </section>
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       INTRO, VIDEO PLAYER & MULTI-DEVICE SHOWCASE
+  ========================================================== -->
+  <section class="py-14 sm:py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <h1 class="reveal-up text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-snug">
+        Desarrolla tu negocio en línea<br class="hidden sm:inline" />
+        con Bebell Digital Solutions
+      </h1>
+
+      <p class="reveal-up mt-4 text-sm sm:text-base text-gray-600 max-w-2xl mx-auto leading-relaxed">
+        Te ayudamos a crear, lanzar y escalar tu tienda online o plataforma digital con herramientas modernas,
+        rápidas y diseñadas para convertir visitantes en clientes desde el primer día.
+      </p>
+
+
+
+
+      <!-- Video Placeholder Card -->
+      <div class="reveal-scale mt-10 max-w-2xl mx-auto">
+        <button
+          type="button"
+          data-video-title="Video de Presentación — Bebell Digital Solutions"
+          class="video-trigger group relative w-full aspect-video bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition overflow-hidden flex items-center justify-center"
+        >
+          <!-- REPLACE: Video Poster Thumbnail -->
+          <img
+            src="https://placehold.co/800x450/f9fafb/9ca3af?text=VIDEO+POSTER+PLACEHOLDER+(16:9)"
+            alt="Video de presentación"
+            class="w-full h-full object-cover group-hover:scale-[1.02] transition duration-300"
+          />
+          <div class="absolute inset-0 bg-black/5 group-hover:bg-black/15 transition flex flex-col items-center justify-center gap-2">
+            <span class="w-14 h-14 rounded-full bg-gray-900/90 group-hover:bg-brand-pink text-white flex items-center justify-center shadow-lg transition transform group-hover:scale-110">
+              <i data-lucide="play" class="w-6 h-6 fill-current ml-0.5"></i>
+            </span>
+          </div>
+        </button>
+      </div>
+
+
+
+
+
+      <!-- Feature Badges Strip -->
+      <div class="stagger-group mt-10 pt-6 border-t border-gray-100 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-xs font-semibold text-gray-600">
+        <div class="stagger-item flex items-center gap-2">
+          <i data-lucide="shield-check" class="w-4 h-4 text-brand-pink"></i>
+          <span>Pagos Seguros</span>
+        </div>
+        <div class="stagger-item flex items-center gap-2">
+          <i data-lucide="smartphone" class="w-4 h-4 text-brand-pink"></i>
+          <span>100% Responsivo</span>
+        </div>
+        <div class="stagger-item flex items-center gap-2">
+          <i data-lucide="zap" class="w-4 h-4 text-brand-pink"></i>
+          <span>Carga Ultrarrápida</span>
+        </div>
+        <div class="stagger-item flex items-center gap-2">
+          <i data-lucide="headphones" class="w-4 h-4 text-brand-pink"></i>
+          <span>Soporte Dedicado</span>
+        </div>
+        <div class="stagger-item flex items-center gap-2">
+          <i data-lucide="globe" class="w-4 h-4 text-brand-pink"></i>
+          <span>Dominio Propio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       MAGENTA PORTFOLIO / DEMOS STRIP
+  ========================================================== -->
+  <section id="demos" class="bg-brand-pink py-12 text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="reveal-up text-lg sm:text-xl font-bold tracking-tight">¡Mira nuestras tiendas en acción!</h2>
+
+      <!-- Horizontal Carousel -->
+      <div class="relative mt-6">
+        <div
+          id="demosTrack"
+          class="stagger-group flex gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory py-2 justify-start md:justify-center"
+        >
+          <!-- Demo Card 1 -->
+          <div class="stagger-item snap-center shrink-0 w-44 sm:w-48 rounded-lg overflow-hidden shadow-lg bg-white/10 hover:-translate-y-1 transition">
+            <!-- REPLACE: Demo Store 1 -->
+            <img src="https://placehold.co/320x200/ffffff/DF1783?text=DEMO+TIENDA+1" alt="Demo 1" class="w-full h-28 object-cover" />
+          </div>
+          <!-- Demo Card 2 -->
+          <div class="stagger-item snap-center shrink-0 w-44 sm:w-48 rounded-lg overflow-hidden shadow-lg bg-white/10 hover:-translate-y-1 transition">
+            <!-- REPLACE: Demo Store 2 -->
+            <img src="https://placehold.co/320x200/ffffff/DF1783?text=DEMO+TIENDA+2" alt="Demo 2" class="w-full h-28 object-cover" />
+          </div>
+          <!-- Demo Card 3 -->
+          <div class="stagger-item snap-center shrink-0 w-44 sm:w-48 rounded-lg overflow-hidden shadow-lg bg-white/10 hover:-translate-y-1 transition">
+            <!-- REPLACE: Demo Store 3 -->
+            <img src="https://placehold.co/320x200/ffffff/DF1783?text=DEMO+TIENDA+3" alt="Demo 3" class="w-full h-28 object-cover" />
+          </div>
+          <!-- Demo Card 4 -->
+          <div class="stagger-item snap-center shrink-0 w-44 sm:w-48 rounded-lg overflow-hidden shadow-lg bg-white/10 hover:-translate-y-1 transition">
+            <!-- REPLACE: Demo Store 4 -->
+            <img src="https://placehold.co/320x200/ffffff/DF1783?text=DEMO+TIENDA+4" alt="Demo 4" class="w-full h-28 object-cover" />
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-up mt-7 flex items-center justify-center gap-3 text-xs">
+        <span class="opacity-90">Explora el catálogo completo</span>
+        <a
+          href="#soluciones"
+          class="bg-white text-brand-pink hover:bg-gray-100 font-bold px-4 py-1.5 rounded shadow-sm transition"
+        >
+          Ver Demos
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       3-COLUMN SOLUTIONS / STORE TYPES
+  ========================================================== -->
+  <section id="soluciones" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="reveal-up text-xl sm:text-2xl font-extrabold text-gray-900 max-w-xl mx-auto leading-snug">
+        ¿Cómo nuestra plataforma puede ayudarte a vender más en línea?
+      </h2>
+      <p class="reveal-up mt-3 text-sm text-gray-500 max-w-lg mx-auto">
+        Soluciones adaptadas a tu modelo de negocio con diseño profesional y gestión sencilla.
+      </p>
+
+      <!-- 3 Mockup Cards -->
+      <div class="stagger-group mt-10 grid grid-cols-1 sm:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="stagger-item group flex flex-col items-center">
+          <!-- REPLACE: Solution 1 Mockup -->
+          <img
+            src="https://ik.imagekit.io/bebellagency/bebell-digital-solutions/website/assets/imgi_92_El-Negocio-Digital---_copy_2_1728x.gif?updatedAt=1798676745911"
+            alt="Tienda Emprendedor"
+            class="w-full rounded-xl group-hover:shadow-md transition object-cover"
+          />
+          <h3 class="mt-4 text-sm font-bold text-gray-900"></h3>
+          <p class="mt-1 text-xs text-gray-500"></p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="stagger-item group flex flex-col items-center">
+          <!-- REPLACE: Solution 2 Mockup -->
+          <img
+            src="https://ik.imagekit.io/bebellagency/bebell-digital-solutions/website/assets/imgi_75_El-Negocio-Digital---_copy_4_2048x.gif?updatedAt=1798676745158"
+            alt="Tienda Negocio"
+            class="w-full rounded-xl group-hover:shadow-md transition object-cover"
+          />
+          <h3 class="mt-4 text-sm font-bold text-gray-900"></h3>
+          <p class="mt-1 text-xs text-gray-500"></p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="stagger-item group flex flex-col items-center">
+          <!-- REPLACE: Solution 3 Mockup -->
+          <img
+            src="https://ik.imagekit.io/bebellagency/bebell-digital-solutions/website/assets/imgi_84_El-Negocio-Digital---_copy_5_2048x.gif?updatedAt=1798676745416"
+            alt="Tienda Corporativa"
+            class="w-full rounded-xl group-hover:shadow-md transition object-cover"
+          />
+          <h3 class="mt-4 text-sm font-bold text-gray-900"></h3>
+          <p class="mt-1 text-xs text-gray-500"></p>
+        </div>
+      </div>
+
+   
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       ALTERNATING FEATURE BANDS (4 BANDS)
+  ========================================================== -->
+  <div id="para-quien" class="overflow-x-hidden">
+    <!-- Band 1: Gray BG — Image Left, Text Right -->
+    <section class="bg-gray-100 py-14">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div class="reveal-left">
+          <!-- REPLACE: Band 1 Multi-Device Image -->
+          <img
+            src="https://placehold.co/480x320/e5e7eb/111827?text=DISPOSITIVOS+SHOWCASE"
+            alt="Plataforma multidispositivo"
+            class="w-full rounded-2xl shadow-sm object-cover"
+          />
+        </div>
+        <div class="reveal-right">
+          <h3 class="text-xl font-extrabold text-gray-900">¿Por qué elegirnos?</h3>
+          <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+            Combinamos diseño limpio, velocidad y herramientas de marketing para que gestiones tus productos,
+            pedidos y clientes sin complicaciones técnicas ni comisiones ocultas.
+          </p>
+          <a
+            href="#contacto"
+            class="mt-5 inline-block bg-brand-pink hover:bg-brand-pinkDark text-white text-xs font-bold px-5 py-2.5 rounded transition"
+          >
+            Ver Planes
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Band 2: White BG — Text Left, Vertical Portrait Right -->
+    <section class="bg-white py-14">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div class="reveal-left order-2 md:order-1">
+          <h3 class="text-xl font-extrabold text-gray-900">¿Vendes Productos?</h3>
+          <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+            Muestra tu inventario físico o digital con variantes, fotos de alta calidad, carrito de compras
+            optimizado y notificaciones automáticas por correo y WhatsApp.
+          </p>
+          <a
+            href="#contacto"
+            class="mt-5 inline-block bg-brand-pink hover:bg-brand-pinkDark text-white text-xs font-bold px-5 py-2.5 rounded transition"
+          >
+            Más Información
+          </a>
+        </div>
+        <div class="reveal-right order-1 md:order-2 flex justify-center">
+          <!-- REPLACE: Band 2 Portrait Photo (Products) -->
+          <img
+            src="https://ik.imagekit.io/bebellagency/bebell-digital-solutions/website/assets/imgi_118_Tienda_Digital_fc6d6f48-e7ef-4975-b45a-2a6c9a06da8b_1512x.webp"
+            alt="Emprendedora vendiendo productos"
+            class="w-72 sm:w-80 rounded-[2.2rem] shadow-md object-cover aspect-[3/4]"
+          />
+        </div>
+      </div>
+    </section>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    <!-- Band 3: Gray BG — Vertical Portrait Left, Text Right -->
+    <section class="bg-gray-100 py-14">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div class="reveal-left flex justify-center">
+          <!-- REPLACE: Band 3 Portrait Photo (Food / Retail) -->
+          <img
+            src="https://ik.imagekit.io/bebellagency/bebell-digital-solutions/website/assets/imgi_129_Menu_Digital_b954bccd-8dd4-44b3-9837-329da34e36ee_2048x.webp"
+            alt="Negocio de alimentos y pedidos"
+            class="w-72 sm:w-80 rounded-[2.2rem] shadow-md object-cover aspect-[3/4]"
+          />
+        </div>
+        <div class="reveal-right">
+          <h3 class="text-xl font-extrabold text-gray-900">¿Vendes Alimentos?</h3>
+          <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+            Recibe pedidos en línea sin intermediarios costosos. Configura menús digitales, zonas de entrega,
+            horarios y pagos con tarjeta o efectivo al instante.
+          </p>
+          <a
+            href="#contacto"
+            class="mt-5 inline-block bg-brand-pink hover:bg-brand-pinkDark text-white text-xs font-bold px-5 py-2.5 rounded transition"
+          >
+            Más Información
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!-- Band 4: White BG — Text Left, Vertical Portrait Right -->
+    <section class="bg-white py-14">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div class="reveal-left order-2 md:order-1">
+          <h3 class="text-xl font-extrabold text-gray-900">¿Vendes Servicios?</h3>
+          <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+            Automatiza tus reservas, cotizaciones y cobros recurrentes. Proyecta una imagen profesional
+            que genere confianza inmediata en tus clientes potenciales.
+          </p>
+          <a
+            href="#contacto"
+            class="mt-5 inline-block bg-brand-pink hover:bg-brand-pinkDark text-white text-xs font-bold px-5 py-2.5 rounded transition"
+          >
+            Más Información
+          </a>
+        </div>
+        <div class="reveal-right order-1 md:order-2 flex justify-center">
+          <!-- REPLACE: Band 4 Portrait Photo (Services) -->
+          <img
+            src="https://ik.imagekit.io/bebellagency/bebell-digital-solutions/website/assets/imgi_138_Oficina_Digital_ee029471-05bf-4204-9eb0-c88136575565_2048x.webp"
+            alt="Profesional ofreciendo servicios"
+            class="w-72 sm:w-80 rounded-[2.2rem] shadow-md object-cover aspect-[3/4]"
+          />
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       FULL-WIDTH PROCESS CTA BANNER (IMAGE + MAGENTA OVERLAY)
+  ========================================================== -->
+  <section class="relative py-20 sm:py-28 text-center text-white overflow-hidden">
+    <!-- REPLACE: Background Overhead Team Planning Photo -->
+    <img
+      src="https://placehold.co/1600x600/4a044e/ffffff?text=BACKGROUND+TEAM+PLANNING+PHOTO"
+      alt="Equipo planificando proyecto"
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-purple-900/75 via-brand-pink/70 to-purple-900/75"></div>
+
+    <div class="reveal-scale relative z-10 max-w-2xl mx-auto px-4">
+      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight drop-shadow">
+        ¡Iniciemos el Proceso!
+      </h2>
+      <p class="mt-3 text-sm sm:text-base text-white/90">
+        Da el primer paso para transformar tu negocio hoy mismo.
+      </p>
+      <a
+        href="#contacto"
+        class="mt-6 inline-block bg-brand-pink hover:bg-brand-pinkDark border border-white/30 text-white text-xs sm:text-sm font-bold px-7 py-3 rounded shadow-lg transition"
+      >
+        Comenzar Ahora
+      </a>
+    </div>
+  </section>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  <!-- =========================================================
+       TESTIMONIALS / VIDEO STORIES SECTION
+  ========================================================== -->
+  <section id="testimonios" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="reveal-up text-xl sm:text-2xl font-extrabold text-gray-900">
+        Conoce lo que dicen nuestros clientes
+      </h2>
+      <p class="reveal-up mt-2 text-sm text-gray-500 max-w-lg mx-auto">
+        Historias reales de emprendedores y marcas que ya venden en línea con nosotros.
+      </p>
+
+      <!-- 4 Portrait Video Cards -->
+      <div class="stagger-group mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5">
+        <!-- Testimonial 1 -->
+        <button
+          type="button"
+          data-video-title="Testimonio — María Gómez"
+          class="stagger-item video-trigger group relative aspect-[3/4] rounded-xl overflow-hidden shadow-md text-left"
+        >
+          <!-- REPLACE: Testimonial 1 Photo -->
+          <img src="https://placehold.co/320x420/1f2937/ffffff?text=TESTIMONIO+1" alt="Testimonio 1" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+          <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 group-hover:bg-brand-pink group-hover:text-white text-gray-900 flex items-center justify-center shadow transition">
+            <i data-lucide="play" class="w-4 h-4 fill-current ml-0.5"></i>
+          </span>
+          <div class="absolute bottom-3 left-3 right-3 text-white">
+            <p class="text-xs font-bold leading-tight">María Gómez</p>
+            <p class="text-[11px] text-white/75">Tienda de Moda</p>
+          </div>
+        </button>
+
+        <!-- Testimonial 2 -->
+        <button
+          type="button"
+          data-video-title="Testimonio — Laura Díaz"
+          class="stagger-item video-trigger group relative aspect-[3/4] rounded-xl overflow-hidden shadow-md text-left"
+        >
+          <!-- REPLACE: Testimonial 2 Photo -->
+          <img src="https://placehold.co/320x420/374151/ffffff?text=TESTIMONIO+2" alt="Testimonio 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+          <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 group-hover:bg-brand-pink group-hover:text-white text-gray-900 flex items-center justify-center shadow transition">
+            <i data-lucide="play" class="w-4 h-4 fill-current ml-0.5"></i>
+          </span>
+          <div class="absolute bottom-3 left-3 right-3 text-white">
+            <p class="text-xs font-bold leading-tight">Laura Díaz</p>
+            <p class="text-[11px] text-white/75">Cosmética Natural</p>
+          </div>
+        </button>
+
+        <!-- Testimonial 3 -->
+        <button
+          type="button"
+          data-video-title="Testimonio — Sofía Herrera"
+          class="stagger-item video-trigger group relative aspect-[3/4] rounded-xl overflow-hidden shadow-md text-left"
+        >
+          <!-- REPLACE: Testimonial 3 Photo -->
+          <img src="https://placehold.co/320x420/1f2937/ffffff?text=TESTIMONIO+3" alt="Testimonio 3" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+          <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 group-hover:bg-brand-pink group-hover:text-white text-gray-900 flex items-center justify-center shadow transition">
+            <i data-lucide="play" class="w-4 h-4 fill-current ml-0.5"></i>
+          </span>
+          <div class="absolute bottom-3 left-3 right-3 text-white">
+            <p class="text-xs font-bold leading-tight">Sofía Herrera</p>
+            <p class="text-[11px] text-white/75">Estudio Creativo</p>
+          </div>
+        </button>
+
+        <!-- Testimonial 4 -->
+        <button
+          type="button"
+          data-video-title="Testimonio — Carlos Ruiz"
+          class="stagger-item video-trigger group relative aspect-[3/4] rounded-xl overflow-hidden shadow-md text-left"
+        >
+          <!-- REPLACE: Testimonial 4 Photo -->
+          <img src="https://placehold.co/320x420/374151/ffffff?text=TESTIMONIO+4" alt="Testimonio 4" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+          <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 group-hover:bg-brand-pink group-hover:text-white text-gray-900 flex items-center justify-center shadow transition">
+            <i data-lucide="play" class="w-4 h-4 fill-current ml-0.5"></i>
+          </span>
+          <div class="absolute bottom-3 left-3 right-3 text-white">
+            <p class="text-xs font-bold leading-tight">Carlos Ruiz</p>
+            <p class="text-[11px] text-white/75">Accesorios Tech</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- Dual Action Buttons -->
+      <div class="reveal-up mt-8 flex items-center justify-center gap-3">
+        <a href="#contacto" class="bg-brand-pink hover:bg-brand-pinkDark text-white text-xs font-bold px-5 py-2 rounded transition">
+          Ver más casos
+        </a>
+        <a href="#demos" class="bg-brand-pinkLight hover:bg-pink-200 text-brand-pink text-xs font-bold px-5 py-2 rounded transition">
+          Explorar demos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAGENTA PROMO BANNER ("DESARROLLA TU TIENDA")
+  ========================================================== -->
+  <section class="bg-brand-pink py-12 sm:py-16 text-white overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <!-- Left Typography -->
+      <div class="reveal-left text-center md:text-left">
+        <p class="text-lg sm:text-2xl font-extrabold uppercase tracking-wider">DESARROLLA TU</p>
+        <h2 class="text-5xl sm:text-6xl font-black text-brand-yellow uppercase leading-none mt-1">
+          TIENDA
+        </h2>
+        <div class="mt-6 inline-flex items-center gap-2 bg-white/15 backdrop-blur px-4 py-2 rounded-full text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-brand-yellow"></span>
+          <span>bebelldigitalsolutions.com</span>
+        </div>
+      </div>
+
+      <!-- Right Multi-Device Mockup -->
+      <div class="reveal-right">
+        <!-- REPLACE: Promo Banner Multi-Device Showcase -->
+        <img
+          src="https://placehold.co/620x360/ffffff/111827?text=TIENDA+MULTI-DEVICE+SHOWCASE"
+          alt="Desarrolla tu tienda online"
+          class="w-full h-auto rounded-2xl shadow-2xl object-cover"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       BLOG / "INNOVACIÓN DIGITAL" SECTION
+  ========================================================== -->
+  <section id="blog" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center">
+        <h2 class="reveal-up text-xl sm:text-2xl font-extrabold text-gray-900">Innovación Digital</h2>
+        <p class="reveal-up mt-2 text-sm text-gray-500 max-w-xl mx-auto">
+          Guías prácticas, tendencias de comercio electrónico y consejos para hacer crecer tu marca.
+        </p>
+      </div>
+
+      <div class="stagger-group mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Blog Card 1 -->
+        <article class="stagger-item flex flex-col">
+          <!-- REPLACE: Blog Post 1 Image -->
+          <img
+            src="https://placehold.co/400x280/16a34a/ffffff?text=BLOG+1+WHATSAPP"
+            alt="Automatización por WhatsApp"
+            class="w-full h-48 object-cover rounded-lg shadow-sm"
+          />
+          <h3 class="mt-4 text-sm font-extrabold text-gray-900 leading-snug">
+            Automatización y Ventas por WhatsApp Business para tu Tienda Online
+          </h3>
+          <p class="mt-2 text-xs text-gray-600 leading-relaxed flex-1">
+            Descubre cómo conectar tu catálogo digital con respuestas rápidas y seguimiento de pedidos para
+            cerrar más ventas sin perder tiempo.
+          </p>
+          <a href="#" class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-brand-pink hover:underline">
+            Leer más <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="stagger-item flex flex-col">
+          <!-- REPLACE: Blog Post 2 Image -->
+          <img
+            src="https://placehold.co/400x280/d97706/ffffff?text=BLOG+2+E-COMMERCE"
+            alt="Importancia de tener tienda propia"
+            class="w-full h-48 object-cover rounded-lg shadow-sm"
+          />
+          <h3 class="mt-4 text-sm font-extrabold text-gray-900 leading-snug">
+            La Importancia de Tener tu Propia Tienda Online Frente a las Redes Sociales
+          </h3>
+          <p class="mt-2 text-xs text-gray-600 leading-relaxed flex-1">
+            Las redes atraen tráfico, pero tu tienda propia te da control total sobre tus clientes,
+            métricas, pagos automatizados y posicionamiento en Google.
+          </p>
+          <a href="#" class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-brand-pink hover:underline">
+            Leer más <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="stagger-item flex flex-col">
+          <!-- REPLACE: Blog Post 3 Image -->
+          <img
+            src="https://placehold.co/400x280/2563eb/ffffff?text=BLOG+3+MARKETING"
+            alt="Estrategias de conversión"
+            class="w-full h-48 object-cover rounded-lg shadow-sm"
+          />
+          <h3 class="mt-4 text-sm font-extrabold text-gray-900 leading-snug">
+            Domina las Estrategias de Marketing y Conversión en tu Checkout
+          </h3>
+          <p class="mt-2 text-xs text-gray-600 leading-relaxed flex-1">
+            Optimiza el proceso de pago, reduce carritos abandonados y aumenta el ticket promedio con
+            cupones y ofertas complementarias.
+          </p>
+          <a href="#" class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-brand-pink hover:underline">
+            Leer más <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Multi-Device Showcase Image -->
+      <div class="reveal-up mt-12 max-w-2xl mx-auto">
+        <!-- REPLACE: Multi-Device Mockup (Laptop + Monitor + Tablet + Phone) -->
+        <img
+          src="https://placehold.co/760x260/ffffff/374151?text=MULTI-DEVICE+SHOWCASE+(LAPTOP,+DESKTOP,+MOBILE)"
+          alt="Diseños responsivos en todos los dispositivos"
+          class="w-full h-auto rounded-xl mx-auto object-contain"
+        />
+      </div>
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       SUPPORT CTA BANNER (IMAGE + PURPLE/MAGENTA OVERLAY)
+  ========================================================== -->
+  <section id="contacto" class="relative py-16 sm:py-24 text-white overflow-hidden">
+    <!-- REPLACE: Support Team Background Photo -->
+    <img
+      src="https://placehold.co/1600x520/312e81/ffffff?text=SUPPORT+TEAM+BACKGROUND+PHOTO"
+      alt="Equipo de soporte"
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-indigo-950/85 via-purple-900/75 to-brand-pink/75"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="reveal-up max-w-md">
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">¿Necesitas Ayuda?</h2>
+        <p class="mt-3 text-sm text-white/90 leading-relaxed">
+          Nuestro equipo está listo para asesorarte en cada paso y ayudarte a elegir la solución ideal para tu negocio.
+        </p>
+        <a
+          href="mailto:hola@bebelldigitalsolutions.com"
+          class="mt-6 inline-block bg-brand-pink hover:bg-brand-pinkDark text-white text-xs font-bold px-6 py-3 rounded shadow-lg transition"
+        >
+          Contáctanos
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="bg-gray-100 text-gray-600 pt-14 pb-8 border-t border-gray-200">
+    <div class="stagger-group max-w-5xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-xs">
+      <!-- Column 1 -->
+      <div class="stagger-item">
+        <h4 class="font-bold text-gray-900 uppercase tracking-wider mb-3">Soluciones</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-brand-pink transition">Tiendas Online</a></li>
+          <li><a href="#" class="hover:text-brand-pink transition">Páginas Web</a></li>
+          <li><a href="#" class="hover:text-brand-pink transition">Automatizaciones</a></li>
+          <li><a href="#" class="hover:text-brand-pink transition">Integraciones de Pago</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="stagger-item">
+        <h4 class="font-bold text-gray-900 uppercase tracking-wider mb-3">Empresa</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-brand-pink transition">Sobre Nosotros</a></li>
+          <li><a href="#demos" class="hover:text-brand-pink transition">Portafolio</a></li>
+          <li><a href="#testimonios" class="hover:text-brand-pink transition">Testimonios</a></li>
+          <li><a href="#blog" class="hover:text-brand-pink transition">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="stagger-item">
+        <h4 class="font-bold text-gray-900 uppercase tracking-wider mb-3">Soporte</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-brand-pink transition">Centro de Ayuda</a></li>
+          <li><a href="#" class="hover:text-brand-pink transition">Preguntas Frecuentes</a></li>
+          <li><a href="#" class="hover:text-brand-pink transition">Términos y Condiciones</a></li>
+          <li><a href="#" class="hover:text-brand-pink transition">Política de Privacidad</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter -->
+      <div class="stagger-item">
+        <h4 class="font-bold text-gray-900 uppercase tracking-wider mb-3">Boletín</h4>
+        <p class="mb-3 leading-relaxed">Recibe novedades, recursos y ofertas especiales.</p>
+        <form id="newsletterForm" class="space-y-2">
+          <input
+            type="email"
+            required
+            placeholder="Tu correo electrónico"
+            class="w-full px-3 py-2 rounded border border-gray-300 bg-white text-gray-800 focus:outline-none focus:border-brand-pink"
+          />
+          <button
+            type="submit"
+            class="w-full bg-brand-pink hover:bg-brand-pinkDark text-white font-bold py-2 rounded transition"
+          >
+            Suscribirse
+          </button>
+        </form>
+        <p id="newsletterMsg" class="hidden mt-2 text-green-600 font-semibold">
+          ¡Gracias por suscribirte!
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="reveal-up max-w-5xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+      <div class="flex items-center gap-4">
+        <a href="#" aria-label="Instagram" class="hover:text-brand-pink transition"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="Facebook" class="hover:text-brand-pink transition"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="YouTube" class="hover:text-brand-pink transition"><i data-lucide="youtube" class="w-4 h-4"></i></a>
+        <a href="#" aria-label="LinkedIn" class="hover:text-brand-pink transition"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+      </div>
+      <p>© <span id="year"></span> Bebell Digital Solutions. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       VIDEO MODAL (FOR INTRO VIDEO & TESTIMONIAL CARDS)
+  ========================================================== -->
+  <div
+    id="videoModal"
+    class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm items-center justify-center p-4"
+  >
+    <div class="bg-gray-900 text-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-white/10">
+      <div class="flex items-center justify-between px-5 py-3 border-b border-white/10">
+        <h4 id="videoModalTitle" class="text-sm font-bold">Video</h4>
+        <button id="closeVideoModal" aria-label="Cerrar" class="p-1 text-gray-400 hover:text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="aspect-video bg-black flex flex-col items-center justify-center p-6 text-center">
+        <i data-lucide="film" class="w-12 h-12 text-brand-pink mb-3"></i>
+        <p class="text-sm text-gray-300">
+          Reemplaza este bloque con tu <code>&lt;iframe&gt;</code> de YouTube/Vimeo o etiqueta <code>&lt;video&gt;</code>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =========================================================
+       FLOATING BACK-TO-TOP BUTTON
+  ========================================================== -->
+  <button
+    id="backToTop"
+    aria-label="Volver arriba"
+    class="fixed bottom-5 right-5 z-40 hidden w-10 h-10 rounded-full bg-brand-pink hover:bg-brand-pinkDark text-white shadow-lg items-center justify-center transition"
+  >
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  <!-- =========================================================
+       VANILLA JAVASCRIPT + GSAP SCROLL REVEALS
+  ========================================================== -->
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Dynamic footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Video Modal Logic
+    const videoModal = document.getElementById('videoModal');
+    const videoModalTitle = document.getElementById('videoModalTitle');
+    const closeVideoModal = document.getElementById('closeVideoModal');
+
+    document.querySelectorAll('.video-trigger').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        videoModalTitle.textContent = btn.getAttribute('data-video-title') || 'Video';
+        videoModal.classList.remove('hidden');
+        videoModal.classList.add('flex');
+      });
+    });
+
+    const hideModal = () => {
+      videoModal.classList.add('hidden');
+      videoModal.classList.remove('flex');
+    };
+
+    closeVideoModal.addEventListener('click', hideModal);
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) hideModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') hideModal();
+    });
+
+    // Newsletter Form Submission
+    const newsletterForm = document.getElementById('newsletterForm');
+    const newsletterMsg = document.getElementById('newsletterMsg');
+    newsletterForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      newsletterForm.reset();
+      newsletterMsg.classList.remove('hidden');
+      setTimeout(() => newsletterMsg.classList.add('hidden'), 4000);
+    });
+
+    // Back to Top Button
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        backToTop.classList.remove('hidden');
+        backToTop.classList.add('flex');
+      } else {
+        backToTop.classList.add('hidden');
+        backToTop.classList.remove('flex');
+      }
+    });
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // =========================================================
+    // GSAP & SCROLLTRIGGER ANIMATIONS
+    // =========================================================
+    gsap.registerPlugin(ScrollTrigger);
+
+    const mm = gsap.matchMedia();
+
+    mm.add('(prefers-reduced-motion: no-preference)', () => {
+      // Initial Page Load (Top Bar, Navbar & Hero Video)
+      gsap.from('.hero-load', {
+        y: -20,
+        opacity: 0,
+        duration: 0.65,
+        stagger: 0.1,
+        ease: 'power3.out',
+      });
+
+      gsap.from('.hero-video-wrap', {
+        opacity: 0,
+        scale: 1.03,
+        duration: 0.9,
+        delay: 0.15,
+        ease: 'power2.out',
+      });
+
+      // Standard Fade-Up Reveals
+      gsap.utils.toArray('.reveal-up').forEach((el) => {
+        gsap.from(el, {
+          y: 36,
+          opacity: 0,
+          duration: 0.75,
+          ease: 'power3.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 88%',
+            once: true,
+          },
+        });
+      });
+
+      // Scale-In Reveals (Video Card & Process CTA)
+      gsap.utils.toArray('.reveal-scale').forEach((el) => {
+        gsap.from(el, {
+          scale: 0.94,
+          y: 24,
+          opacity: 0,
+          duration: 0.8,
+          ease: 'power3.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 86%',
+            once: true,
+          },
+        });
+      });
+
+      // Slide-In Left (Alternating Bands & Promo Banner)
+      gsap.utils.toArray('.reveal-left').forEach((el) => {
+        gsap.from(el, {
+          x: -45,
+          opacity: 0,
+          duration: 0.8,
+          ease: 'power3.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 85%',
+            once: true,
+          },
+        });
+      });
+
+      // Slide-In Right (Alternating Bands & Promo Banner)
+      gsap.utils.toArray('.reveal-right').forEach((el) => {
+        gsap.from(el, {
+          x: 45,
+          opacity: 0,
+          duration: 0.8,
+          ease: 'power3.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 85%',
+            once: true,
+          },
+        });
+      });
+
+      // Staggered Grids & Strips (Badges, Demos, Solutions, Logos, Testimonials, Blog, Footer)
+      gsap.utils.toArray('.stagger-group').forEach((group) => {
+        const items = group.querySelectorAll('.stagger-item');
+        if (!items.length) return;
+
+        gsap.from(items, {
+          y: 30,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.1,
+          ease: 'power3.out',
+          scrollTrigger: {
+            trigger: group,
+            start: 'top 86%',
+            once: true,
+          },
+        });
+      });
+    });
+  </script>
+
+
+
+
+
+
+  
+</body>
+</html>
